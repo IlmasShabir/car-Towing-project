@@ -308,7 +308,7 @@ const ServiceFormModal = ({ open, onClose, editing, onSaved }) => {
           <Input
             value={form.seoTitle}
             onChange={(e) => setForm({ ...form, seoTitle: e.target.value })}
-            placeholder="Emergency Towing Dubai | 24/7 Usama Car Towing"
+            placeholder="Emergency Towing in Dubai | Usama Car Towing"
           />
         </Field>
 
@@ -322,11 +322,11 @@ const ServiceFormModal = ({ open, onClose, editing, onSaved }) => {
           {errors.shortDesc && <span className="a-input-error">{errors.shortDesc}</span>}
         </Field>
 
-        <Field label="Features" hint="Comma separated, no quotes — e.g. 24/7 Availability, Fast Response. Shown on the website with a tick.">
+        <Field label="Features" hint="Comma separated, no quotes — e.g. Jump-start assistance, Secure strapping. Shown on the website with a tick.">
           <Input
             value={form.features}
             onChange={(e) => setForm({ ...form, features: e.target.value })}
-            placeholder="24/7 Availability, Fast Response"
+            placeholder="Jump-start assistance, Secure strapping"
           />
         </Field>
 
@@ -350,7 +350,7 @@ const ServiceFormModal = ({ open, onClose, editing, onSaved }) => {
             rows={3}
             value={form.metaDescription}
             onChange={(e) => setField('metaDescription', e.target.value)}
-            placeholder="24/7 emergency towing service in Dubai…"
+            placeholder="Emergency towing assistance in Dubai…"
           />
         </Field>
 
@@ -392,7 +392,7 @@ const ServiceFormModal = ({ open, onClose, editing, onSaved }) => {
           <Input
             value={form.semanticKeywords}
             onChange={(e) => setField('semanticKeywords', e.target.value)}
-            placeholder="24/7 towing Dubai, tow truck Dubai"
+            placeholder="emergency towing Dubai, tow truck Dubai"
           />
         </Field>
 

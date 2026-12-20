@@ -115,3 +115,12 @@
     text-align: center;
   }
 }
+
+.footer-privacy-link {
+  color: inherit;
+  font-size: 12.5px;
+}
+
+.footer-privacy-link:hover {
+  color: #f5b400;
+}

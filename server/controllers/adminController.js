@@ -354,6 +354,7 @@ const getDashboardStats = async (req, res) => {
 
     // ---- Rating distribution ------------------------------------------------
     const ratingAgg = await Review.aggregate([
+      { $match: { status: "approved" } },
       { $group: { _id: "$rating", count: { $sum: 1 } } },
     ]);
     const ratingDistribution = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };

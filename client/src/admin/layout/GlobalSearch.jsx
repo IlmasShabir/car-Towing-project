@@ -7,7 +7,7 @@ import {
   FiInbox,
 } from 'react-icons/fi';
 import { getBookings } from '../../api/bookingApi';
-import { getReviews } from '../../api/reviewApi';
+import { getAdminReviews } from '../../api/reviewApi';
 import { getServices } from '../../api/serviceApi';
 import { useDebounce } from '../hooks/useDebounce';
 import { Modal } from '../components/ui';
@@ -39,7 +39,7 @@ const GlobalSearch = ({ open, onClose }) => {
     Promise.allSettled([
       getBookings({ search: debounced, limit: 5 }),
       getServices(),
-      getReviews({ search: debounced, limit: 5 }),
+      getAdminReviews({ search: debounced, limit: 5 }),
     ]).then(([bookings, services, reviews]) => {
       if (!mounted) return;
       const servicesAll = services.status === 'fulfilled' ? services.value : [];

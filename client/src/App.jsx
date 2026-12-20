@@ -11,6 +11,7 @@ const Reviews = lazy(() => import('./pages/Reviews'));
 const FAQ = lazy(() => import('./pages/FAQ'));
 const Blog = lazy(() => import('./pages/Blog'));
 const BlogDetail = lazy(() => import('./pages/BlogDetail'));
+const Privacy = lazy(() => import('./pages/Privacy'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 const AdminLogin = lazy(() => import('./pages/admin/AdminLogin'));
 const AdminApp = lazy(() => import('./admin/AdminApp'));
@@ -68,6 +69,7 @@ const App = () => {
             </ProtectedAdminRoute>
           }
         />
+        <Route path="/privacy" element={<Privacy />} />
         <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>

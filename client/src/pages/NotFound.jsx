@@ -14,6 +14,7 @@ const NotFound = () => {
           name="description"
           content="The page you're looking for doesn't exist or may have been moved. Return home or contact Usama Car Towing in Dubai."
         />
+        <meta name="robots" content="noindex" />
       </Helmet>
 
       <Navbar />
@@ -158,7 +159,7 @@ const NotFound = () => {
           <Reveal direction="up" delay={420}>
             <div className="notfound-trust">
               <p className="notfound-trust-title">
-                Need immediate roadside assistance in Dubai?
+                Need roadside assistance in Dubai?
               </p>
               <p className="notfound-trust-sub">
                 Contact our team about service availability in Dubai. <a href="tel:+971586729393">+971 58 672 9393</a>

@@ -49,7 +49,7 @@ const AdminLogin = () => {
             <img src={logo} alt="Usama Car Towing" className="al-logo" />
             <h1>Usama Car Towing</h1>
             <p>
-              24/7 towing &amp; roadside assistance across Dubai. Manage bookings,
+              Towing &amp; roadside assistance in Dubai. Manage bookings,
               services, reviews and notifications from one place.
             </p>
             <div className="al-features">

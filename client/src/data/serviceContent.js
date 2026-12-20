@@ -8,15 +8,15 @@ const serviceContent = {
     slug: 'emergency-towing',
     name: 'Emergency Towing',
     seoTitle: 'Emergency Towing service in Dubai | Usama Car Towing',
-    shortDesc: 'Quick towing for all types of vehicles',
+    shortDesc: 'Towing assistance for breakdowns and accidents',
     longDesc:
       'Our emergency towing service helps move vehicles after a breakdown, accident, or other roadside situation. Contact us with your location and vehicle details to discuss suitable assistance.',
     features: [
       'Availability confirmed when you contact us',
       'Arrival Time Estimates',
-      'Professional & Experienced Team',
-      'Safe & Secure Towing',
-      'Affordable Pricing',
+      'Team available on request',
+      'Safe vehicle handling',
+      'Quote confirmed before booking',
     ],
     h1: 'Emergency Towing in Dubai',
     metaDescription:
@@ -30,7 +30,7 @@ const serviceContent = {
         heading: 'When Do You Need Emergency Towing?',
         paragraphs: [
           'Emergency towing may be necessary when your vehicle cannot safely continue driving. Common situations include sudden breakdowns, engine problems, accident damage, overheating, damaged wheels, or a vehicle that will not start.',
-          'If continuing to drive could make the problem worse or put you and other road users at risk, professional towing can provide a safer way to transport the vehicle.',
+          'If continuing to drive could make the problem worse or put you and other road users at risk, towing can provide a safer way to transport the vehicle.',
         ],
       },
       {
@@ -54,7 +54,7 @@ const serviceContent = {
         heading: 'Why Choose Our Emergency Towing Service?',
         bullets: [
           'Availability confirmed when you contact us',
-          'Professional towing assistance',
+          'Towing assistance',
           'Suitable recovery equipment',
           'Safe vehicle handling',
           'Clear communication',
@@ -82,13 +82,13 @@ const serviceContent = {
     slug: 'roadside-assistance',
     name: 'Roadside Assistance',
     seoTitle: 'Roadside Assistance in Dubai | Usama Car Towing',
-    shortDesc: 'Help on the road, anywhere anytime',
+    shortDesc: 'Roadside help for common vehicle issues',
     longDesc:
-      'From flat tyres to minor mechanical issues, our roadside assistance team reaches you fast and gets you moving again without needing a full tow, wherever you are in Dubai.',
+      'From flat tyres to minor mechanical issues, contact our team to discuss roadside assistance options in Dubai.',
     features: [
       'Availability confirmed when you contact us',
       'On-site minor repairs',
-      'Transparent pricing',
+      'Quote confirmed before booking',
     ],
     h1: 'Roadside Assistance in Dubai',
     metaDescription:
@@ -154,7 +154,7 @@ const serviceContent = {
     slug: 'battery-jump-start',
     name: 'Battery Jump Start',
     seoTitle: 'Car Breakdown Service in Dubai | Usama Car Towing',
-    shortDesc: "We'll get your battery back to life",
+    shortDesc: 'Battery jump-start assistance in Dubai',
     longDesc:
       'If your car will not start because of a discharged battery, contact us to discuss jump-start assistance.',
     features: ['Jump-start assistance', 'Contact us to confirm vehicle compatibility'],
@@ -163,7 +163,7 @@ const serviceContent = {
       'Car battery jump-start assistance in Dubai. Contact our team with your vehicle details.',
     intro: [
       'A dead battery can leave your car stranded even when there is nothing else wrong with the vehicle. Our **car battery jump start service in Dubai** helps drivers whose vehicles will not start because of a discharged battery.',
-      'Instead of attempting an unsafe jump start yourself, professional roadside assistance can help assess the situation and provide the appropriate assistance.',
+      'Instead of attempting an unsafe jump start yourself, roadside assistance can help assess the situation and provide the appropriate assistance.',
     ],
     sections: [
       {
@@ -193,7 +193,7 @@ const serviceContent = {
         heading: 'What If Your Car Does Not Start After a Jump Start?',
         paragraphs: [
           'A vehicle that remains unable to start may have a problem with the battery, alternator, starter motor, or another electrical component.',
-          'In such cases, repeatedly attempting to start the vehicle may not solve the underlying problem. Arranging professional vehicle recovery can allow the car to be taken to a workshop for proper diagnosis.',
+          'In such cases, repeatedly attempting to start the vehicle may not solve the underlying problem. Arranging vehicle recovery can allow the car to be taken to a workshop for proper diagnosis.',
         ],
       },
       {
@@ -223,15 +223,15 @@ const serviceContent = {
   'commercial-vehicle-towing': {
     slug: 'commercial-vehicle-towing',
     name: 'Commercial Vehicle Towing',
-    seoTitle: 'Commercial Vehicle Towing servicein Dubai | Usama Car Towing',
-    shortDesc: 'Trusted towing solutions for commercial vehicles.',
+    seoTitle: 'Commercial Vehicle Towing Service in Dubai | Usama Car Towing',
+    shortDesc: 'Towing and transport for commercial vehicles.',
     longDesc:
       'Contact us with the vehicle type, load, pickup point, and destination to discuss commercial vehicle or equipment transport.',
     features: [
       'Site-to-site vehicle transportation',
       'Heavy commercial vehicle shifting',
       'Construction equipment transportation',
-      'Safe and reliable loading & delivery',
+      'Loading and delivery details confirmed before transport',
     ],
     h1: 'Commercial Vehicle Towing in Dubai',
     metaDescription:
@@ -259,7 +259,7 @@ const serviceContent = {
       {
         heading: 'Commercial Vehicle Breakdown Recovery',
         paragraphs: [
-          'A broken-down commercial vehicle can affect more than one driver—it can disrupt an entire business operation. Professional recovery allows the vehicle to be moved to a workshop or another safe destination instead of remaining stranded on the road.',
+          'A broken-down commercial vehicle can affect more than one driver—it can disrupt an entire business operation. Recovery allows the vehicle to be moved to a workshop or another safe destination instead of remaining stranded on the road.',
         ],
       },
       {
@@ -297,9 +297,9 @@ const serviceContent = {
     slug: 'heavy-vehicle-recovery',
     name: 'Heavy Vehicle Recovery',
     seoTitle: 'Heavy Vehicle towing & Recovery in  Dubai | Usama Car Towing',
-    shortDesc: 'Recovery from sand or any situation',
+    shortDesc: 'Recovery for stuck or difficult-to-access vehicles',
     longDesc:
-      'Whether your car is stuck in sand, a ditch, or a tricky spot, our recovery team has the right equipment to safely pull your vehicle out without further damage.',
+      'Contact us to discuss recovery options for vehicles stuck in sand, ditches or other difficult locations.',
     features: ['Desert & off-road recovery', 'Specialised winching equipment', 'Careful handling'],
     h1: 'Heavy Vehicle Recovery in Dubai',
     metaDescription:
@@ -333,7 +333,7 @@ const serviceContent = {
         heading: 'Recovery From Sand and Difficult Locations',
         paragraphs: [
           'Vehicles can become stuck in sand or other difficult areas. Attempting to recover a heavy vehicle without appropriate equipment can potentially cause additional damage.',
-          'Professional recovery equipment can help move the vehicle in a controlled manner.',
+          'Suitable recovery equipment can help move the vehicle in a controlled manner.',
         ],
       },
       {
@@ -415,7 +415,7 @@ const serviceContent = {
       {
         heading: 'Safe Transportation for Luxury and Exotic Cars',
         paragraphs: [
-          'Careful handling is particularly important when transporting high-value vehicles. The right equipment, secure loading, and experienced operators can help provide a safer transportation experience.',
+          'Careful handling is particularly important when transporting high-value vehicles. Suitable equipment and secure loading can help provide a safer transportation experience.',
         ],
       },
       {
@@ -439,16 +439,16 @@ const serviceContent = {
     slug: 'motorcycle-towing',
     name: 'Motorcycle Towing',
     seoTitle: 'Motorcycle Towing in Dubai | Usama Car Towing',
-    shortDesc: 'Safe towing for motorcycles',
+    shortDesc: 'Motorcycle transport after breakdowns or accidents',
     longDesc:
-      'Motorcycles need specialised towing equipment to avoid damage. Our team uses purpose-built ramps and straps to transport your bike safely.',
+      'Motorcycles need suitable equipment to reduce movement during transport. Contact us to discuss loading and secure strapping options.',
     features: ['Purpose-built motorcycle ramps', 'Secure strapping', 'Careful loading & unloading'],
     h1: 'Motorcycle Towing in Dubai',
     metaDescription:
       'Motorcycle towing in Dubai. Safe transportation for motorcycles using purpose-built ramps and secure strapping after a breakdown or accident.',
     intro: [
       'A motorcycle breakdown or accident can leave you unable to continue your journey. Our **motorcycle towing service in Dubai** provides transportation assistance when a motorcycle cannot safely be ridden to its destination.',
-      'Whether the issue is a breakdown, accident, damaged tire, or another problem, professional motorcycle transportation can help move the bike safely.',
+      'Whether the issue is a breakdown, accident, damaged tire, or another problem, motorcycle transportation can help move the bike to a requested destination.',
     ],
     sections: [
       {
@@ -482,7 +482,7 @@ const serviceContent = {
       {
         heading: 'Motorcycle Recovery After an Accident',
         paragraphs: [
-          'If your motorcycle has been involved in an accident and is no longer safe to ride, professional recovery can help transport it without requiring you to ride a damaged vehicle.',
+          'If your motorcycle has been involved in an accident and is no longer safe to ride, recovery can help transport it without requiring you to ride a damaged vehicle.',
         ],
       },
       {
@@ -506,16 +506,16 @@ const serviceContent = {
     slug: 'accident-recovery',
     name: 'Accident Recovery',
     seoTitle: 'Accident Recovery in Dubai | Usama Car Towing',
-    shortDesc: 'Professional accident recovery service',
+    shortDesc: 'Recovery for accident-damaged vehicles',
     longDesc:
-      'After an accident, we help recover and transport your vehicle safely and quickly, coordinating with you every step of the way during a stressful time.',
-    features: ['Rapid response', 'Coordination support', 'Safe, careful recovery'],
+      'After an accident, we help recover and transport your vehicle while keeping you informed about the next steps.',
+    features: ['Availability confirmed when you contact us', 'Coordination support', 'Careful recovery'],
     h1: 'Accident Recovery in Dubai',
     metaDescription:
       'Accident recovery in Dubai. Safe transport of accident-damaged vehicles from the scene to a garage, workshop or your preferred destination.',
     intro: [
       'A road accident can leave your vehicle damaged and unsafe to drive. Our **accident recovery service in Dubai** helps transport accident-damaged vehicles from the scene to a garage, workshop, home, or another suitable destination.',
-      'The recovery method depends on the condition of the vehicle. If the wheels, steering, suspension, or other important components are damaged, professional recovery can help prevent the need to drive the vehicle after an accident.',
+      'The recovery method depends on the condition of the vehicle. If the wheels, steering, suspension, or other important components are damaged, vehicle recovery can help prevent the need to drive the vehicle after an accident.',
     ],
     sections: [
       {
@@ -525,7 +525,7 @@ const serviceContent = {
           'If possible and safe:',
         ],
         steps: [
-          'Move away from immediate traffic danger.',
+          'Move away from traffic where safe to do so.',
           'Turn on your hazard lights.',
           'Check whether anyone needs emergency medical assistance.',
           'Follow applicable UAE accident-reporting procedures.',
@@ -566,7 +566,7 @@ const serviceContent = {
       {
         heading: 'Safe Transportation of Damaged Vehicles',
         paragraphs: [
-          'Driving an accident-damaged vehicle can potentially worsen existing damage or create additional safety risks. Professional recovery allows the vehicle to be transported without requiring the owner to drive it to a workshop.',
+          'Driving an accident-damaged vehicle can potentially worsen existing damage or create additional safety risks. Vehicle recovery allows the vehicle to be transported without requiring the owner to drive it to a workshop.',
         ],
       },
       {

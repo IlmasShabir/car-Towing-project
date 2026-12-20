@@ -2,11 +2,11 @@ import React, { useState } from 'react';
 import { createReview } from '../api/reviewApi';
 import './ReviewForm.css';
 
-const ReviewForm = ({ onClose, onSubmitted }) => {
+const ReviewForm = ({ onClose }) => {
   const [form, setForm] = useState({ name: '', location: '', text: '' });
   const [rating, setRating] = useState(5);
   const [hoverRating, setHoverRating] = useState(0);
-  const [status, setStatus] = useState('idle'); // idle | loading | error
+  const [status, setStatus] = useState('idle'); // idle | loading | success | error
   const [errorMsg, setErrorMsg] = useState('');
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
@@ -17,13 +17,29 @@ const ReviewForm = ({ onClose, onSubmitted }) => {
     setErrorMsg('');
 
     try {
-      const newReview = await createReview({ ...form, rating });
-      onSubmitted(newReview);
+      await createReview({ ...form, rating });
+      setStatus('success');
     } catch (err) {
       setStatus('error');
       setErrorMsg(err.message);
     }
   };
+
+  if (status === 'success') {
+    return (
+      <div className="review-form-overlay" onClick={onClose}>
+        <div className="review-form-modal" role="status" onClick={(e) => e.stopPropagation()}>
+          <h3>Thank you</h3>
+          <p className="review-form-subtitle">
+            Your review will appear once our team has checked it.
+          </p>
+          <button type="button" className="review-form-submit" onClick={onClose}>
+            Close
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="review-form-overlay" onClick={onClose}>

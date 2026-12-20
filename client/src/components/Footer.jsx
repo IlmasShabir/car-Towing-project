@@ -60,6 +60,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <p>© {new Date().getFullYear()} Usama Car Towing . All Rights Reserved.</p>
+        <Link to="/privacy" className="footer-privacy-link">Privacy Policy</Link>
          <div className="footer-socials">
           <a href="https://www.facebook.com/share/1JZygL2Fr1/" aria-label="Facebook">
             <FaFacebookF />

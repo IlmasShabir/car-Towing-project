@@ -1,9 +1,8 @@
-import React from 'react';
 import './CTABanner.css';
 
 const CTABanner = ({
-  title = 'Need Immediate Assistance?',
-  subtitle = 'We are just one call away!',
+  title = 'Need Towing Assistance?',
+  subtitle = 'Call or message our team to discuss your request.',
   bullets = [],
   variant = 'bar',
 }) => {
@@ -19,7 +18,7 @@ const CTABanner = ({
             ))}
           </ul>
         )}
-        <a href="tel:+971 58 672 9393" className="cta-btn-primary">
+        <a href="tel:+971586729393" className="cta-btn-primary">
           📞 Call Now: +971 58 672 9393
         </a>
       </div>
@@ -33,7 +32,7 @@ const CTABanner = ({
         <p>{subtitle}</p>
       </div>
       <div className="cta-bar-actions">
-        <a href="tel:+971 58 672 9393" className="cta-btn-primary">
+        <a href="tel:+971586729393" className="cta-btn-primary">
           📞 Call Now
         </a>
         <a href="https://wa.me/971586729393" className="cta-btn-outline">

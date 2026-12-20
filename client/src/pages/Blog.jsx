@@ -58,11 +58,11 @@ const Blog = () => {
         <title>Blog | Usama Car Towing — Dubai Roadside Assistance Tips</title>
         <meta
           name="description"
-          content="Expert guides and tips on car towing, roadside assistance, battery replacement and recovery in Dubai. Stay informed with Usama Car Towing."
+          content="Guides and tips on car towing, roadside assistance, battery replacement and recovery in Dubai. Stay informed with Usama Car Towing."
         />
         <link rel="canonical" href="https://cartowingservicedubai.com/blog" />
         <meta property="og:title" content="Blog — Usama Car Towing | Dubai Towing & Roadside Assistance" />
-        <meta property="og:description" content="Expert guides and tips on car towing, roadside assistance, battery replacement and recovery in Dubai." />
+        <meta property="og:description" content="Guides and tips on car towing, roadside assistance, battery replacement and recovery in Dubai." />
         <meta property="og:url" content="https://cartowingservicedubai.com/blog" />
         <meta property="og:type" content="website" />
       </Helmet>

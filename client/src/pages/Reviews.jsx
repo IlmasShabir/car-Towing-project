@@ -29,12 +29,6 @@ const Reviews = () => {
       .finally(() => setLoading(false));
   }, []);
 
-  const handleSubmitted = (newReview) => {
-    setReviews((prev) => [newReview, ...prev]);
-    setShowForm(false);
-    setPage(1);
-  };
-
   const avgRating = reviews.length
     ? (reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length).toFixed(1)
     : null;
@@ -46,7 +40,7 @@ const Reviews = () => {
   return (
     <>
       <Helmet>
-        <title>Best Towing Services in Dubai | Usama Car Towing</title>
+        <title>Customer Reviews | Usama Car Towing</title>
         <meta name="description" content="Read customer reviews about Usama Car Towing in Dubai." />
         <link rel="canonical" href="https://cartowingservicedubai.com/reviews" />
       </Helmet>
@@ -107,7 +101,7 @@ const Reviews = () => {
       </section>
 
       {showForm && (
-        <ReviewForm onClose={() => setShowForm(false)} onSubmitted={handleSubmitted} />
+        <ReviewForm onClose={() => setShowForm(false)} />
       )}
 
       <Footer />

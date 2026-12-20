@@ -18,7 +18,7 @@ const About = () => {
   return (
     <>
       <Helmet>
-        <title>Trusted Towing Services in Dubai | Usama Car Towing</title>
+        <title>Towing Services in Dubai | Usama Car Towing</title>
         <meta name="description" content="Learn about Usama Car Towing and the towing and roadside assistance services offered in Dubai." />
         <link rel="canonical" href="https://cartowingservicedubai.com/about" />
       </Helmet>

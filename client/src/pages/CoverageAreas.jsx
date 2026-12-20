@@ -10,7 +10,7 @@ const CoverageAreas = () => {
   return (
     <>
       <Helmet>
-        <title>Best Towing Services Near Me in Dubai | Usama Car Towing</title>
+        <title>Towing Coverage Areas in Dubai | Usama Car Towing</title>
         <meta name="description" content="Check the areas covered across Dubai for car towing and roadside assistance." />
         <link rel="canonical" href="https://cartowingservicedubai.com/coverage-areas" />
       </Helmet>
@@ -20,7 +20,7 @@ const CoverageAreas = () => {
       <Reveal>
         <CTABanner
           title="Need Towing Service in Dubai?"
-          subtitle="Call us now or send your location"
+          subtitle="Call us or send your location"
         />
       </Reveal>
       <Footer />
